@@ -37,7 +37,7 @@ El proyecto separa la configuración generada por STM32CubeMX (en C) de la lógi
 | **`LCK`** | **`PB12`** | `I2S2_WS` | Word Select / LRCLK (48 kHz) |
 | **`BCK`** | **`PB10`** | `I2S2_CK` | Bit Clock |
 | **`DIN`** | **`PC1`** | `I2S2_SDO` | Serial Data Out (16-bit Philips) |
-| **`SCK`** | *Puente `H3L` a `L`* | System Clock | Usa PLL interno del PCM5102A (no requiere MCK externo) |
+| **`SCK`** | *'Na'* | System Clock | Usa PLL interno del PCM5102A (no requiere MCK externo) |
 
 ### 2. Configuración de Puentes Traseros (`H1L` – `H4L`)
 
@@ -47,8 +47,8 @@ En los módulos GY-PCM5102 con pads sin soldar, los pines de control quedan flot
 | :--- | :--- | :--- | :--- |
 | **`H1L`** | `FLT` | Centro → **`L`** (GND) | Filtro digital de latencia normal |
 | **`H2L`** | `DEMP` | Centro → **`L`** (GND) | De-emphasis desactivado |
-| **`H3L`** | `SCK` | Centro → **`L`** (GND) | Habilita generación interna de reloj vía PLL |
-| **`H4L`** | `XSMT` | Centro → **`H`** (3.3V) | Desactiva el *Soft Mute* permanente |
+| **`H3L`** | `XSMT` | Centro → **`H`** (3V3) | Desactiva el *Soft Mute* permanente  |
+| **`H4L`** | `FMT` | Centro → **`L`** (GND) | FMT = I2S |
 
 ---
 
@@ -80,6 +80,6 @@ En la arquitectura del STM32H750, el controlador `DMA1` **no tiene acceso físic
 ## Créditos y Licencias
 
 * **DaisySP / Soundpipe:** Algoritmos DSP portados a C++ por Ben Sergentanis / Electrosmith (Licencia MIT), basados en *Soundpipe* de Paul Batchelor.
-* **Hardware Base:** Esquema derivado de [WeActStudio/MiniSTM32H7xx](https://github.com).
+* **Hardware Base:** Esquema derivado de [WeActStudio/MiniSTM32H7xx](https://github.com/WeActStudio/MiniSTM32H7xx).
 
 
