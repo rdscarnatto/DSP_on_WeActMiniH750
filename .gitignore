@@ -1,0 +1,27 @@
+# Carpetas de compilación y binarios
+build/
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+
+# Archivos temporales de CMake y Ninja
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Configuración local de IDE
+.vscode/
+.settings/
+*.bak
